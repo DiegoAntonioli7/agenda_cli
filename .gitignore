@@ -1,0 +1,23 @@
+# Build do Mix
+/_build/
+
+# Dependências
+/deps/
+
+# Arquivos gerados em runtime
+/contacts.json
+
+# Crash dumps do Erlang
+erl_crash.dump
+
+# Arquivos temporários
+*.ez
+*.beam
+
+# Configurações locais do editor
+.vscode/
+.idea/
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
